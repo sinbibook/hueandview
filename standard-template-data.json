@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.61.0",
-    "generatedAt": "2026-12-15T00:40:20.910554710Z",
+    "version": "1.62.0",
+    "generatedAt": "2026-12-15T00:42:05.628879976Z",
     "templateType": "trip_l",
     "propertyId": "01a1483c-618d-7099-88ba-f3c2476fde63",
     "homepageId": "01a1be59-261b-7fae-9367-06041d9c9a13"
@@ -1339,7 +1339,7 @@
                     "id": "01a1f80b-a272-7511-8885-0badc78ccfca",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1be59-261b-7fae-9367-06041d9c9a13/index_hero/1795162873787-hy96ez0lls.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "남산뷰",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1347,7 +1347,7 @@
                     "id": "01a1f80b-a1a6-7717-b0df-1c5fbe7567b0",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1be59-261b-7fae-9367-06041d9c9a13/index_hero/1795162873857-a4zlckf537.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "힐링",
                     "isSelected": true,
                     "blockId": null
                   },
